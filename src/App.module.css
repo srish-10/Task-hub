@@ -1,0 +1,47 @@
+:global(*) {
+  box-sizing: border-box;
+}
+
+:global(body) {
+  margin: 0;
+  background-color: #f3efe9;
+  font-family: "Inter", Arial, sans-serif;
+  color: #22232b;
+}
+
+:global(button),
+:global(input) {
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.heading {
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -1.5px;
+  color: #202330;
+  border-left: 5px solid #dc7954;
+  padding-left: 16px;
+  margin: 0 0 28px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 20px 12px;
+  }
+
+  .heading {
+    font-size: 28px;
+  }
+}
